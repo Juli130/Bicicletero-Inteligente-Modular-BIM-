@@ -111,7 +111,7 @@ bicicletero-smart/
 
 | | |
 |---|---|
-| **Autores** | Julián Cuello · Diego H. de la Rosa |
+| **Autores** | Diego H. de la Rosa . Julián Cuello |
 | **Tutor** | Ing. Mario Bugallo |
 
 <div align="center">
